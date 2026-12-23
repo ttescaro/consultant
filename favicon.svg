@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tiago Tescaro monogram">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0f172a" stroke="#0284c7" stroke-opacity="0.85" stroke-width="2" />
+  <text x="29" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="28" font-weight="800" fill="#f8fafc" letter-spacing="-1.5">TT</text>
+  <circle cx="49" cy="40" r="4" fill="#38bdf8" />
+</svg>

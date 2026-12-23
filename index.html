@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8fafc">
+  <title>Tiago Tescaro — Consultoria em Desenvolvimento de Software &amp; E-commerce Enterprise</title>
+  <meta name="description"
+    content="Consultoria especializada em Adobe Commerce / Magento 2, integrações SAP ERP, APIs e desenvolvimento Full Stack (Node.js, React, Next.js, PHP). Atendimento Brasil e remoto global.">
+  <meta name="author" content="Tiago Tescaro">
+  <link rel="canonical" href="https://ttescaro.github.io/consultant/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+  <!-- Security Policy -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- TODO(security): HTTP response headers (X-Frame-Options: DENY, Content-Security-Policy frame-ancestors 'none', X-Content-Type-Options: nosniff, Permissions-Policy) cannot be enforced via HTML meta tags on GitHub Pages; configure them at the CDN/reverse-proxy layer (e.g., Cloudflare) if using a custom domain. -->
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ttescaro.github.io/consultant/">
+  <meta property="og:title" content="Tiago Tescaro — Consultoria em Desenvolvimento de Software &amp; E-commerce Enterprise">
+  <meta property="og:description"
+    content="15+ anos projetando e escalando ecossistemas Adobe Commerce / Magento 2, integrações SAP ERP e aplicações sob medida em Node.js, React e Next.js.">
+  <meta property="og:image" content="https://ttescaro.github.io/consultant/assets/profile.jpg">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="640">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Tiago Tescaro — Software Engineering Consulting">
+  <meta name="twitter:description"
+    content="Adobe Commerce / Magento 2, SAP ERP middleware, and custom Full Stack development in Node.js, React, and Next.js.">
+  <meta name="twitter:image" content="https://ttescaro.github.io/consultant/assets/profile.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://ttescaro.github.io/consultant/#service",
+          "name": "Tiago Tescaro — Software Engineering Consulting",
+          "url": "https://ttescaro.github.io/consultant/",
+          "image": "https://ttescaro.github.io/consultant/assets/profile.jpg",
+          "email": "mailto:tiago.tescaro@hotmail.com",
+          "telephone": "+55-11-99191-0755",
+          "areaServed": "Worldwide",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Tatuí",
+            "addressRegion": "SP",
+            "addressCountry": "BR"
+          },
+          "provider": {
+            "@id": "https://ttescaro.github.io/consultant/#person"
+          },
+          "serviceType": [
+            "Adobe Commerce & Magento 2 Consulting",
+            "SAP ERP & API Middleware Integrations",
+            "Full Stack Web Application Development",
+            "Cloud Architecture & Technical Leadership"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://ttescaro.github.io/consultant/#person",
+          "name": "Tiago Tescaro",
+          "jobTitle": "Senior Full Stack Engineer & Adobe Commerce Specialist",
+          "url": "https://ttescaro.github.io/resume/",
+          "image": "https://ttescaro.github.io/consultant/assets/profile.jpg",
+          "email": "mailto:tiago.tescaro@hotmail.com",
+          "telephone": "+55-11-99191-0755",
+          "sameAs": [
+            "https://www.linkedin.com/in/tiagotescaro",
+            "https://github.com/ttescaro",
+            "https://ttescaro.github.io/resume/",
+            "https://ttescaro.github.io/blog/"
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+
+<body id="top">
+  <a href="#main-content" class="skip-link" data-i18n="skip">Pular para o conteúdo principal</a>
+
+  <!-- Sticky Navigation -->
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Tiago Tescaro — Home">
+        <span class="brand-mark" aria-hidden="true">TT</span>
+        <span class="brand-text">
+          <span class="brand-name">Tiago Tescaro</span>
+          <span class="brand-sub" data-i18n="brand.sub">Consultoria</span>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#services" class="nav-link" data-i18n="nav.services">Serviços</a>
+        <a href="#cases" class="nav-link" data-i18n="nav.cases">Cases</a>
+        <a href="#process" class="nav-link" data-i18n="nav.process">Como Trabalho</a>
+        <a href="#stack" class="nav-link" data-i18n="nav.stack">Stack</a>
+        <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="https://ttescaro.github.io/resume/" class="nav-link nav-link--external" target="_blank"
+          rel="noopener noreferrer">
+          <span data-i18n="nav.resume">Currículo</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+        <a href="https://ttescaro.github.io/blog/" class="nav-link nav-link--external" target="_blank"
+          rel="noopener noreferrer">
+          <span data-i18n="nav.blog">Blog</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" id="lang-toggle" class="lang-btn" data-i18n-aria="nav.switchLangAria"
+          aria-label="Alternar idioma para inglês">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+            <path d="M2 12h20" />
+          </svg>
+          <span id="lang-toggle-label">EN</span>
+        </button>
+
+        <a href="#contact" class="btn btn--primary btn--sm" data-i18n="nav.cta">Falar sobre um projeto</a>
+      </div>
+
+      <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" data-i18n-aria="nav.menuAria"
+        aria-label="Abrir ou fechar menu de navegação" aria-expanded="false" aria-controls="mobile-menu">
+        <svg id="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+        <svg id="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+    <div class="mobile-menu-list">
+      <a href="#services" class="mobile-menu-link" data-i18n="nav.services">Serviços</a>
+      <a href="#cases" class="mobile-menu-link" data-i18n="nav.cases">Cases</a>
+      <a href="#process" class="mobile-menu-link" data-i18n="nav.process">Como Trabalho</a>
+      <a href="#stack" class="mobile-menu-link" data-i18n="nav.stack">Stack</a>
+      <a href="#faq" class="mobile-menu-link" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" class="mobile-menu-link" data-i18n="nav.contact">Contato</a>
+      <a href="https://ttescaro.github.io/resume/" class="mobile-menu-link" target="_blank" rel="noopener noreferrer">
+        <span data-i18n="nav.resume">Currículo</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17 17 7" />
+          <path d="M7 7h10v10" />
+        </svg>
+      </a>
+      <a href="https://ttescaro.github.io/blog/" class="mobile-menu-link" target="_blank" rel="noopener noreferrer">
+        <span data-i18n="nav.blog">Blog</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17 17 7" />
+          <path d="M7 7h10v10" />
+        </svg>
+      </a>
+    </div>
+    <div class="mobile-menu-footer">
+      <button type="button" id="lang-toggle-mobile" class="lang-btn">
+        <span id="lang-toggle-mobile-label">EN</span>
+        <span data-i18n="nav.switchLangLabel">Switch to English</span>
+      </button>
+      <a href="#contact" class="btn btn--primary btn--sm" data-i18n="nav.cta">Falar sobre um projeto</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.availability">Disponível para novos projetos · Brasil &amp; Remoto Global</span>
+          </p>
+
+          <h1 class="hero-title" data-i18n="hero.title">
+            Consultoria em Engenharia de Software &amp; E-commerce Enterprise
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Mais de 15 anos projetando, escalando e integrando ecossistemas Adobe Commerce / Magento 2, middleware SAP
+            ERP e aplicações sob medida em Node.js, React e Next.js.
+          </p>
+
+          <div class="hero-actions">
+            <a id="hero-whatsapp-cta"
+              href="https://wa.me/5511991910755?text=Ol%C3%A1%20Tiago!%20Vim%20pela%20sua%20p%C3%A1gina%20de%20consultoria%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+              target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span data-i18n="hero.ctaWhatsapp">Falar no WhatsApp</span>
+            </a>
+
+            <a href="#contact" class="btn btn--secondary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span data-i18n="hero.ctaBriefing">Enviar Briefing</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value" data-i18n="hero.metric1.value">15+ anos</span>
+              <span class="metric-label" data-i18n="hero.metric1.label">Engenharia de Software</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value" data-i18n="hero.metric2.value">Adobe Certified</span>
+              <span class="metric-label" data-i18n="hero.metric2.label">Commerce Developer</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value" data-i18n="hero.metric3.value">BR &amp; EUA</span>
+              <span class="metric-label" data-i18n="hero.metric3.label">Entregas Enterprise</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="portrait-frame">
+            <picture>
+              <source srcset="./assets/profile.webp" type="image/webp">
+              <img src="./assets/profile.jpg" data-i18n-alt="hero.portraitAlt"
+                alt="Foto de Tiago Tescaro, consultor de engenharia de software" width="640" height="640"
+                loading="eager" decoding="async">
+            </picture>
+          </div>
+
+          <div class="hero-card-info">
+            <div class="hero-card-top">
+              <h2 class="hero-card-name">Tiago Tescaro</h2>
+              <span class="hero-card-tz">UTC-3</span>
+            </div>
+            <p class="hero-card-role" data-i18n="hero.cardRole">Arquiteto de Soluções &amp; Tech Lead</p>
+            <p class="hero-card-badge">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+              <span data-i18n="hero.cardBadge">Adobe Certified Professional · Remoto (UTC-3)</span>
+            </p>
+          </div>
+
+          <div class="hero-card-tags">
+            <span class="tag-pill">Adobe Commerce</span>
+            <span class="tag-pill">SAP ERP</span>
+            <span class="tag-pill">Node.js &amp; Next.js</span>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <!-- 01 / Services -->
+    <section id="services" class="section section--surface">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index" data-i18n="services.index">01 / Serviços</span>
+          <h2 class="section-title" data-i18n="services.title">Como posso ajudar a sua operação técnica</h2>
+          <p class="section-lead" data-i18n="services.lead">
+            Atuação prática da arquitetura à entrega em produção, unindo visão de negócio, código sustentável e
+            integrações resilientes.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="8" cy="21" r="1" />
+                  <circle cx="19" cy="21" r="1" />
+                  <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                </svg>
+              </span>
+              <span class="service-kicker" data-i18n="services.s1.kicker">E-commerce Enterprise</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s1.title">Adobe Commerce &amp; Magento 2</h3>
+            <p class="service-desc" data-i18n="services.s1.desc">
+              Evolução, customização e estabilidade de lojas de alto volume em Adobe Commerce Cloud e Magento 2.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="services.s1.b1">Módulos customizados e regras de negócio complexas</li>
+              <li data-i18n="services.s1.b2">Extensões de Catálogo, EAV e operações multi-storefront</li>
+              <li data-i18n="services.s1.b3">Otimização de performance, deploys e manutenção evolutiva</li>
+            </ul>
+            <a href="#contact" class="card-link" data-select-service="commerce">
+              <span data-i18n="services.s1.cta">Discutir projeto Commerce</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="8" height="8" x="3" y="3" rx="2" />
+                  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+                  <rect width="8" height="8" x="13" y="13" rx="2" />
+                </svg>
+              </span>
+              <span class="service-kicker" data-i18n="services.s2.kicker">Sistemas Conectados</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s2.title">Integrações ERP, APIs &amp; Middleware</h3>
+            <p class="service-desc" data-i18n="services.s2.desc">
+              Conexão confiável entre e-commerce, ERPs e marketplaces para eliminar gargalos manuais e inconsistências.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="services.s2.b1">Middleware sob medida entre Magento 2 e SAP ERP</li>
+              <li data-i18n="services.s2.b2">Integrações de marketplaces (ex.: SkyHub) e fluxos de pedidos</li>
+              <li data-i18n="services.s2.b3">Construção e evolução de APIs REST e GraphQL</li>
+            </ul>
+            <a href="#contact" class="card-link" data-select-service="erp">
+              <span data-i18n="services.s2.cta">Planejar integração</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <span class="service-kicker" data-i18n="services.s3.kicker">Engenharia de Produto</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s3.title">Desenvolvimento Full Stack Sob Medida</h3>
+            <p class="service-desc" data-i18n="services.s3.desc">
+              Aplicações web, portais operacionais e backends escaláveis desenhados para a necessidade real do seu time.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="services.s3.b1">Backends e serviços de integração em Node.js, Express e PHP</li>
+              <li data-i18n="services.s3.b2">Interfaces modernas e rápidas com React.js e Next.js</li>
+              <li data-i18n="services.s3.b3">Modelagem de banco de dados (MySQL e MongoDB)</li>
+            </ul>
+            <a href="#contact" class="card-link" data-select-service="fullstack">
+              <span data-i18n="services.s3.cta">Solicitar escopo sob medida</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+                </svg>
+              </span>
+              <span class="service-kicker" data-i18n="services.s4.kicker">Escala &amp; Governança</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s4.title">Arquitetura Cloud, CI/CD &amp; Liderança Técnica</h3>
+            <p class="service-desc" data-i18n="services.s4.desc">
+              Apoio estratégico para times que precisam ganhar previsibilidade, qualidade de entrega e maturidade em
+              cloud.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="services.s4.b1">Infraestrutura em AWS, containers Docker e pipelines CI/CD</li>
+              <li data-i18n="services.s4.b2">Liderança técnica, revisão de código e padrões de engenharia</li>
+              <li data-i18n="services.s4.b3">Diagnóstico arquitetural e plano de evolução técnica</li>
+            </ul>
+            <a href="#contact" class="card-link" data-select-service="architecture">
+              <span data-i18n="services.s4.cta">Agendar diagnóstico</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Cases -->
+    <section id="cases" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index" data-i18n="cases.index">02 / Cases &amp; Experiência</span>
+          <h2 class="section-title" data-i18n="cases.title">Projetos reais em ambientes de alta exigência</h2>
+          <p class="section-lead" data-i18n="cases.lead">
+            Destaques da minha trajetória construindo e liderando ecossistemas de e-commerce e integração no Brasil e
+            nos EUA.
+          </p>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card">
+            <div class="case-meta">
+              <span data-i18n="cases.c1.region">Brasil</span>
+              <span class="case-period" data-i18n="cases.c1.period">2024 — Atual</span>
+            </div>
+            <h3 class="case-client">Belt Nutrition</h3>
+            <p class="case-role" data-i18n="cases.c1.role">Full Stack Engineer &amp; Integration Lead</p>
+            <p class="case-summary" data-i18n="cases.c1.summary">
+              Arquitetura e evolução de plataforma middleware em Node.js, Express e Next.js responsável por integrar a
+              operação Magento 2 ao SAP ERP.
+            </p>
+            <p class="case-outcome" data-i18n="cases.c1.outcome">
+              Entrega: sincronização operacional confiável, gestão de infraestrutura cloud e pipelines CI/CD
+              automatizados.
+            </p>
+            <div class="case-tags">
+              <span class="tag-pill">Node.js</span>
+              <span class="tag-pill">Next.js</span>
+              <span class="tag-pill">Magento 2</span>
+              <span class="tag-pill">SAP ERP</span>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-meta">
+              <span data-i18n="cases.c2.region">EUA · Remoto</span>
+              <span class="case-period" data-i18n="cases.c2.period">2022 — Atual</span>
+            </div>
+            <h3 class="case-client">Wagento Commerce</h3>
+            <p class="case-role" data-i18n="cases.c2.role">Senior Magento Full Stack Developer</p>
+            <p class="case-summary" data-i18n="cases.c2.summary">
+              Desenvolvimento de módulos customizados e otimizações em Adobe Commerce Cloud para lojistas
+              internacionais.
+            </p>
+            <p class="case-outcome" data-i18n="cases.c2.outcome">
+              Entrega: extensões de Catálogo/EAV multi-storefront e APIs REST/GraphQL para integrações críticas.
+            </p>
+            <div class="case-tags">
+              <span class="tag-pill">Adobe Commerce</span>
+              <span class="tag-pill">GraphQL</span>
+              <span class="tag-pill">REST APIs</span>
+              <span class="tag-pill">PHP</span>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-meta">
+              <span data-i18n="cases.c3.region">Enterprise · Brasil</span>
+              <span class="case-period" data-i18n="cases.c3.period">2018 — 2022</span>
+            </div>
+            <h3 class="case-client">DIGITAL HUB &amp; B2W Digital</h3>
+            <p class="case-role" data-i18n="cases.c3.role">Magento Technical Lead &amp; Developer</p>
+            <p class="case-summary" data-i18n="cases.c3.summary">
+              Liderança técnica de entregas Adobe Commerce na AWS (DIGITAL HUB) e integrações de marketplaces via SkyHub
+              em Magento 1 e 2 (B2W Digital).
+            </p>
+            <p class="case-outcome" data-i18n="cases.c3.outcome">
+              Entrega: padrões full-stack, decisões arquiteturais AWS e operação de marketplaces em larga escala.
+            </p>
+            <div class="case-tags">
+              <span class="tag-pill">AWS</span>
+              <span class="tag-pill">SkyHub</span>
+              <span class="tag-pill">Magento 1 &amp; 2</span>
+              <span class="tag-pill">Tech Lead</span>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-meta">
+              <span data-i18n="cases.c4.region">Em produção · Brasil</span>
+              <span class="case-period">2026</span>
+            </div>
+            <h3 class="case-client" data-i18n="cases.c4.title">Caipirona Lanches — Cardápio Digital</h3>
+            <p class="case-role" data-i18n="cases.c4.role">Produto Web Mobile-First &amp; Pedidos via WhatsApp</p>
+            <p class="case-summary" data-i18n="cases.c4.summary">
+              Cardápio digital interativo em produção com carrinho persistente, customização de adicionais por item,
+              cupons de desconto e barra gamificada de brinde.
+            </p>
+            <p class="case-outcome" data-i18n="cases.c4.outcome">
+              Entrega: pedidos estruturados enviados direto ao WhatsApp (entrega/retirada e pagamento) sem comissão de
+              apps de terceiros.
+            </p>
+            <div class="case-tags">
+              <span class="tag-pill">HTML/CSS/JS</span>
+              <span class="tag-pill">Tailwind CSS</span>
+              <span class="tag-pill">WhatsApp Checkout</span>
+              <span class="tag-pill">Mobile-First</span>
+            </div>
+            <a href="https://ttescaro.github.io/cardapiocaipirona/" target="_blank" rel="noopener noreferrer"
+              class="card-link">
+              <span data-i18n="cases.liveLink">Ver projeto em produção</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Process & Engagement Models -->
+    <section id="process" class="section section--surface">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index" data-i18n="process.index">03 / Processo &amp; Formatos</span>
+          <h2 class="section-title" data-i18n="process.title">Como trabalho com clientes e times técnicos</h2>
+          <p class="section-lead" data-i18n="process.lead">
+            Comunicação direta, escopo claro e visibilidade em cada etapa — sem burocracia desnecessária.
+          </p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="step-num">01</span>
+            <h3 class="step-title" data-i18n="process.p1.title">Diagnóstico Inicial</h3>
+            <p class="step-desc" data-i18n="process.p1.desc">
+              Entendimento do cenário atual, gargalos técnicos, integrações críticas e objetivos de negócio.
+            </p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">02</span>
+            <h3 class="step-title" data-i18n="process.p2.title">Proposta &amp; Arquitetura</h3>
+            <p class="step-desc" data-i18n="process.p2.desc">
+              Definição do plano técnico, riscos, entregas esperadas, prazo estimado e modelo de contratação.
+            </p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">03</span>
+            <h3 class="step-title" data-i18n="process.p3.title">Execução Transparente</h3>
+            <p class="step-desc" data-i18n="process.p3.desc">
+              Desenvolvimento incremental com Git Flow, code review, CI/CD e atualizações frequentes de progresso.
+            </p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">04</span>
+            <h3 class="step-title" data-i18n="process.p4.title">Handover &amp; Evolução</h3>
+            <p class="step-desc" data-i18n="process.p4.desc">
+              Documentação objetiva, validação em produção e transferência de conhecimento ou evolução contínua.
+            </p>
+          </li>
+        </ol>
+
+        <h3 class="subsection-title" data-i18n="models.title">Formatos de Contratação</h3>
+
+        <div class="models-grid">
+          <article class="model-card">
+            <h4 class="model-title" data-i18n="models.m1.title">Projeto com Escopo Fechado</h4>
+            <p class="model-ideal" data-i18n="models.m1.ideal">
+              Ideal para novos módulos Magento 2, middlewares de integração, APIs ou aplicações web com objetivo bem
+              definido.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="models.m1.b1">Escopo, marcos e entregáveis acordados previamente</li>
+              <li data-i18n="models.m1.b2">Documentação técnica e acompanhamento de go-live</li>
+              <li data-i18n="models.m1.b3">Previsibilidade de prazo e investimento</li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary btn--full" data-select-service="fullstack"
+              data-i18n="models.m1.cta">Solicitar proposta</a>
+          </article>
+
+          <article class="model-card model-card--featured">
+            <span class="model-badge" data-i18n="models.m2.badge">Mais procurado</span>
+            <h4 class="model-title" data-i18n="models.m2.title">Consultoria / Retainer Mensal</h4>
+            <p class="model-ideal" data-i18n="models.m2.ideal">
+              Ideal para empresas que precisam de especialista sênior contínuo para arquitetura, evolução técnica e
+              suporte ao time.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="models.m2.b1">Dedicação recorrente com priorização flexível</li>
+              <li data-i18n="models.m2.b2">Code reviews, mentoria e apoio em decisões de stack</li>
+              <li data-i18n="models.m2.b3">Alinhamento contínuo com produto e engenharia</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full" data-select-service="architecture"
+              data-i18n="models.m2.cta">Consultar disponibilidade</a>
+          </article>
+
+          <article class="model-card">
+            <h4 class="model-title" data-i18n="models.m3.title">Auditoria &amp; Resgate Técnico</h4>
+            <p class="model-ideal" data-i18n="models.m3.ideal">
+              Ideal para destravar integrações instáveis, gargalos de performance ou dívida técnica acumulada em Adobe
+              Commerce / Node.js.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="models.m3.b1">Análise aprofundada de código, arquitetura e deploy</li>
+              <li data-i18n="models.m3.b2">Mapa priorizado de correções rápidas e estruturais</li>
+              <li data-i18n="models.m3.b3">Sessão técnica de apresentação com sua equipe</li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary btn--full" data-select-service="audit"
+              data-i18n="models.m3.cta">Pedir auditoria</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Stack & Credentials -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index" data-i18n="stack.index">04 / Stack &amp; Credenciais</span>
+          <h2 class="section-title" data-i18n="stack.title">Tecnologias dominadas e certificações</h2>
+          <p class="section-lead" data-i18n="stack.lead">
+            Base técnica consolidada em mais de 15 anos de desenvolvimento web, e-commerce enterprise e integrações.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3 class="stack-title" data-i18n="stack.g1">Commerce &amp; Backend</h3>
+            <ul class="chip-list">
+              <li class="skill-chip">Adobe Commerce Cloud</li>
+              <li class="skill-chip">Magento 1 &amp; 2</li>
+              <li class="skill-chip">Node.js</li>
+              <li class="skill-chip">Express.js</li>
+              <li class="skill-chip">GraphQL &amp; REST APIs</li>
+              <li class="skill-chip" data-i18n="stack.sap">Integrações SAP ERP</li>
+            </ul>
+          </div>
+
+          <div class="stack-card">
+            <h3 class="stack-title" data-i18n="stack.g2">Frontend &amp; Linguagens</h3>
+            <ul class="chip-list">
+              <li class="skill-chip">React.js</li>
+              <li class="skill-chip">Next.js</li>
+              <li class="skill-chip">JavaScript (ES6+)</li>
+              <li class="skill-chip">PHP</li>
+              <li class="skill-chip">HTML5 &amp; CSS3</li>
+              <li class="skill-chip">SASS</li>
+            </ul>
+          </div>
+
+          <div class="stack-card">
+            <h3 class="stack-title" data-i18n="stack.g3">Cloud, Dados &amp; DevOps</h3>
+            <ul class="chip-list">
+              <li class="skill-chip">AWS</li>
+              <li class="skill-chip">Docker</li>
+              <li class="skill-chip">CI/CD</li>
+              <li class="skill-chip">Git Flow</li>
+              <li class="skill-chip">MySQL &amp; MongoDB</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="credentials-grid">
+          <div>
+            <h3 class="credential-col-title" data-i18n="cred.certTitle">Certificações</h3>
+            <div class="credential-list">
+              <article class="credential-card">
+                <h4 class="credential-name" data-i18n="cred.c1.name">Adobe Certified Professional</h4>
+                <p class="credential-org" data-i18n="cred.c1.org">Adobe Commerce Developer</p>
+                <span class="credential-meta">Adobe</span>
+              </article>
+              <article class="credential-card">
+                <h4 class="credential-name" data-i18n="cred.c2.name">Scrum Foundation Professional Certificate</h4>
+                <p class="credential-org" data-i18n="cred.c2.org">SFPC — CertiProf</p>
+                <span class="credential-meta">CertiProf</span>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="credential-col-title" data-i18n="cred.eduTitle">Formação Acadêmica</h3>
+            <div class="credential-list">
+              <article class="credential-card">
+                <h4 class="credential-name" data-i18n="cred.e1.name">Pós-graduação em Gestão de Banco de Dados</h4>
+                <p class="credential-org" data-i18n="cred.e1.org">Faculdades Metropolitanas Unidas (FMU)</p>
+                <span class="credential-meta">2013 — 2014</span>
+              </article>
+              <article class="credential-card">
+                <h4 class="credential-name" data-i18n="cred.e2.name">Análise e Desenvolvimento de Sistemas</h4>
+                <p class="credential-org" data-i18n="cred.e2.org">Faculdade Flamingo</p>
+                <span class="credential-meta">2008 — 2010</span>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="external-bar">
+          <p class="external-bar-text" data-i18n="cred.barText">
+            Quer consultar todo o histórico profissional detalhado ou ler artigos técnicos?
+          </p>
+          <div class="external-bar-actions">
+            <a href="https://ttescaro.github.io/resume/" target="_blank" rel="noopener noreferrer"
+              class="btn btn--ghost btn--sm" data-i18n="cred.viewResume">Ver Currículo Completo</a>
+            <a href="https://ttescaro.github.io/blog/" target="_blank" rel="noopener noreferrer"
+              class="btn btn--secondary btn--sm" data-i18n="cred.viewBlog">Acessar Blog</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / FAQ -->
+    <section id="faq" class="section section--surface">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index" data-i18n="faq.index">05 / Perguntas Frequentes</span>
+          <h2 class="section-title" data-i18n="faq.title">Dúvidas comuns antes de iniciarmos</h2>
+          <p class="section-lead" data-i18n="faq.lead">
+            Respostas rápidas sobre contratação, prazos, atuação com times internos e escopo dos projetos.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span data-i18n="faq.q1">Como funciona a contratação? Atende empresas no Brasil e no exterior?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p class="faq-answer" data-i18n="faq.a1">
+              Sim. Atuo via contrato PJ no Brasil ou prestação de serviços remota internacional (inglês e português,
+              fuso UTC-3), com faturamento claro e alinhamento direto com stakeholders.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span data-i18n="faq.q2">Você trabalha integrado ao nosso time interno de engenharia?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p class="faq-answer" data-i18n="faq.a2">
+              Sim. Posso atuar tanto de forma independente quanto em conjunto com seu time, participando de rituais
+              ágeis, revisões de pull request, definição de arquitetura e pair programming.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span data-i18n="faq.q3">Qual o prazo médio para iniciar um projeto ou diagnóstico?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p class="faq-answer" data-i18n="faq.a3">
+              Após a conversa inicial e validação do escopo, diagnósticos pontuais e consultorias costumam iniciar em
+              poucos dias. Para projetos de escopo fechado, alinhamos o cronograma conforme a complexidade.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span data-i18n="faq.q4">Você atende projetos que não utilizam Magento / Adobe Commerce?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p class="faq-answer" data-i18n="faq.a4">
+              Sim. Além de Adobe Commerce / Magento 2, atuo com desenvolvimento sob medida em Node.js, Express, React,
+              Next.js, PHP, integrações de APIs/ERPs e infraestrutura AWS/Docker.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span data-i18n="faq.q5">Como o orçamento é definido?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p class="faq-answer" data-i18n="faq.a5">
+              O investimento depende do formato escolhido (escopo fechado, retainer mensal ou auditoria) e da
+              complexidade técnica. Envie um resumo pelo formulário ou WhatsApp para receber uma estimativa objetiva.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Contact & Briefing -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index" data-i18n="contact.index">06 / Contato &amp; Briefing</span>
+          <h2 class="section-title" data-i18n="contact.title">Vamos conversar sobre o seu projeto</h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            Baseado em Tatuí, SP (UTC-3), atendendo empresas no Brasil e remotamente no mundo todo. Escolha um canal
+            direto ou envie um briefing rápido.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-cards">
+              <a href="https://wa.me/5511991910755" target="_blank" rel="noopener noreferrer" class="contact-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <span class="contact-label" data-i18n="contact.phoneLabel">WhatsApp / Telefone</span>
+                  <span class="contact-value">+55 11 99191-0755</span>
+                </span>
+              </a>
+
+              <a href="mailto:tiago.tescaro@hotmail.com" class="contact-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <span class="contact-label" data-i18n="contact.emailLabel">E-mail</span>
+                  <span class="contact-value">tiago.tescaro@hotmail.com</span>
+                </span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/tiagotescaro" target="_blank" rel="noopener noreferrer"
+                class="contact-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect width="4" height="12" x="2" y="9" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">/in/tiagotescaro</span>
+                </span>
+              </a>
+
+              <a href="https://github.com/ttescaro" target="_blank" rel="noopener noreferrer" class="contact-card">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">github.com/ttescaro</span>
+                </span>
+              </a>
+            </div>
+
+            <div class="copy-row">
+              <button type="button" id="copy-email-btn" class="btn btn--secondary btn--sm">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span data-i18n="contact.copyEmail">Copiar endereço de e-mail</span>
+              </button>
+              <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="briefing-card">
+            <h3 class="briefing-title" data-i18n="form.title">Briefing Rápido</h3>
+            <p class="briefing-subtitle" data-i18n="form.subtitle">
+              Preencha os campos abaixo para gerar um resumo pronto para envio no WhatsApp ou E-mail.
+            </p>
+
+            <form id="briefing-form" novalidate>
+              <div class="form-grid form-row-spacer">
+                <div class="form-group">
+                  <label for="briefing-name" class="form-label" data-i18n="form.name">Nome *</label>
+                  <input type="text" id="briefing-name" name="name" class="form-control" maxlength="100" required
+                    autocomplete="name" data-i18n-placeholder="form.namePlaceholder" placeholder="Seu nome">
+                </div>
+
+                <div class="form-group">
+                  <label for="briefing-email" class="form-label" data-i18n="form.email">E-mail *</label>
+                  <input type="email" id="briefing-email" name="email" class="form-control" maxlength="150" required
+                    autocomplete="email" data-i18n-placeholder="form.emailPlaceholder" placeholder="voce@empresa.com">
+                </div>
+              </div>
+
+              <div class="form-grid form-row-spacer">
+                <div class="form-group">
+                  <label for="briefing-company" class="form-label" data-i18n="form.company">Empresa (opcional)</label>
+                  <input type="text" id="briefing-company" name="company" class="form-control" maxlength="120"
+                    autocomplete="organization" data-i18n-placeholder="form.companyPlaceholder"
+                    placeholder="Nome da empresa ou operação">
+                </div>
+
+                <div class="form-group">
+                  <label for="briefing-service" class="form-label" data-i18n="form.service">Tipo de necessidade</label>
+                  <select id="briefing-service" name="service" class="form-control">
+                    <option value="commerce" data-i18n="form.service.commerce">Adobe Commerce / Magento 2</option>
+                    <option value="erp" data-i18n="form.service.erp">Integração ERP, APIs ou Middleware</option>
+                    <option value="fullstack" data-i18n="form.service.fullstack">Desenvolvimento Full Stack
+                      (Node/React/Next/PHP)</option>
+                    <option value="architecture" data-i18n="form.service.architecture">Arquitetura Cloud, CI/CD &amp;
+                      Liderança Técnica</option>
+                    <option value="audit" data-i18n="form.service.audit">Auditoria &amp; Resgate Técnico</option>
+                    <option value="other" data-i18n="form.service.other">Outro / Ainda estou definindo</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="briefing-message" class="form-label" data-i18n="form.message">Conte um pouco sobre o desafio
+                  *</label>
+                <textarea id="briefing-message" name="message" class="form-control" rows="4" maxlength="1200" required
+                  data-i18n-placeholder="form.messagePlaceholder"
+                  placeholder="Ex.: Precisamos integrar nosso Magento 2 ao ERP, revisar a arquitetura atual ou evoluir uma aplicação em Node.js/Next.js..."></textarea>
+              </div>
+
+              <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+
+              <div class="form-actions">
+                <button type="button" id="send-whatsapp-btn" class="btn btn--primary" data-i18n="form.sendWhatsapp">
+                  Enviar no WhatsApp
+                </button>
+                <button type="button" id="send-email-btn" class="btn btn--secondary" data-i18n="form.sendEmail">
+                  Abrir no E-mail
+                </button>
+              </div>
+
+              <p class="form-note" data-i18n="form.note">
+                Nenhum dado é salvo neste site — o botão apenas prepara a mensagem no seu aplicativo escolhido.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Tiago Tescaro &middot; <span data-i18n="footer.location">Tatuí, SP, Brasil</span></p>
+      <div class="footer-links">
+        <a href="https://ttescaro.github.io/resume/" target="_blank" rel="noopener noreferrer"
+          data-i18n="nav.resume">Currículo</a>
+        <a href="https://ttescaro.github.io/blog/" target="_blank" rel="noopener noreferrer"
+          data-i18n="nav.blog">Blog</a>
+        <a href="https://www.linkedin.com/in/tiagotescaro" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/ttescaro" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top" data-i18n="footer.top">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>
